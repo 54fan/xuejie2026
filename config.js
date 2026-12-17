@@ -11,6 +11,7 @@ window.PUBLISHED_CONFIG = {
   publishedKeys: {
     // 範例（要公佈哪一天就把該行取消註解並貼入教師口令表中的對應口令）：
     1: "D01-9ZUW",
-    2: "D02-6TAS"
+    2: "D02-6TAS",
+    3: "D03-6YEC"
   }
 };
