@@ -10,6 +10,8 @@ window.PUBLISHED_CONFIG = {
     6: "D06-76B8",
     7: "D07-4XVD",
     8: "D08-5FQA",
-    9: "D09-MW55"
+    9: "D09-MW55",
+    10: "D10-K9NN"
   }
 };
+
