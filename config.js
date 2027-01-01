@@ -11,7 +11,12 @@ window.PUBLISHED_CONFIG = {
     7: "D07-4XVD",
     8: "D08-5FQA",
     9: "D09-MW55",
-    10: "D10-K9NN"
+    10: "D10-K9NN",
+    11: "D11-7YVV",
+    12: "D12-URNM",
+    13: "D13-RQZ8",
+    14: "D14-9W6W",
+    15: "D15-QSTK"
   }
 };
 
